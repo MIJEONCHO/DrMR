@@ -26,3 +26,8 @@ To try the intentional failure, use the Capsule Scanner sample and replace its t
 Run only programs you trust. Separate processes do not provide an OS sandbox. A verdict applies to the recorded scope. Free to run for individuals and businesses; not open source. See `LICENSE.md` and the third-party notices in `NOTICES/`, both included in the [latest release](https://github.com/MIJEONCHO/DrMR/releases/tag/v1.0.0-beta) ZIP.
 
 Developed by AI Companion Lab. Copyright (c) 2026 Mijeon Cho.
+
+
+## Contributors
+
+- [pwrarj](https://github.com/pwrarj) (youjong jung)
